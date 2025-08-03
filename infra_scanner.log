@@ -1,0 +1,979 @@
+2025-08-03 07:11:42,256 - utils - INFO - Created 5 mock jobs for testing
+2025-08-03 07:11:42,257 - utils - ERROR - SMTP email failed: SMTP configuration incomplete
+2025-08-03 07:11:42,257 - utils - ERROR - Failed to send daily digest
+2025-08-03 07:11:42,257 - utils - WARNING - Email digest failed (check email configuration)
+2025-08-03 07:11:42,257 - utils - INFO - Skipping sheets test - service account not configured
+2025-08-03 07:11:42,258 - utils - INFO - Full pipeline test completed
+2025-08-03 07:11:46,815 - utils - ERROR - Authentication failed: GOOGLE_SERVICE_ACCOUNT_FILE environment variable not set
+2025-08-03 07:12:20,609 - utils - INFO - Google Sheets credentials not configured - skipping sheets functionality
+2025-08-03 07:12:20,611 - utils - INFO - Infrastructure Hiring Scanner initialized
+2025-08-03 07:12:20,611 - utils - INFO - Testing scanner components...
+2025-08-03 07:12:20,611 - utils - INFO - Testing scraper...
+2025-08-03 07:12:20,611 - utils - INFO - Starting Greenhouse scraping...
+2025-08-03 07:12:20,611 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/stripe
+2025-08-03 07:12:23,193 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/databricks
+2025-08-03 07:12:24,768 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/snowflake
+2025-08-03 07:12:24,822 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:12:25,958 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:12:28,019 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:12:28,019 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/snowflake after 3 attempts
+2025-08-03 07:12:29,024 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/palantir
+2025-08-03 07:12:29,079 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:12:30,134 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:12:32,188 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:12:32,188 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/palantir after 3 attempts
+2025-08-03 07:12:33,192 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/robinhood
+2025-08-03 07:12:34,804 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/coinbase
+2025-08-03 07:12:34,964 - utils - WARNING - Request failed (attempt 1): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:12:36,121 - utils - WARNING - Request failed (attempt 2): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:12:38,275 - utils - WARNING - Request failed (attempt 3): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:12:38,276 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/coinbase after 3 attempts
+2025-08-03 07:12:39,283 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/plaid
+2025-08-03 07:12:39,336 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:12:40,483 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:12:42,545 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:12:42,545 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/plaid after 3 attempts
+2025-08-03 07:12:43,549 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/figma
+2025-08-03 07:12:45,267 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/notion
+2025-08-03 07:12:45,319 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:12:46,440 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:12:48,499 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:12:48,499 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/notion after 3 attempts
+2025-08-03 07:12:49,500 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/airtable
+2025-08-03 07:12:50,729 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/linear
+2025-08-03 07:12:50,790 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:12:51,844 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:12:53,903 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:12:53,903 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/linear after 3 attempts
+2025-08-03 07:12:54,905 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/vercel
+2025-08-03 07:12:56,116 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/netlify
+2025-08-03 07:12:57,286 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/cloudflare
+2025-08-03 07:12:58,768 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/fastly
+2025-08-03 07:12:59,999 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/datadog
+2025-08-03 07:13:02,323 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/newrelic
+2025-08-03 07:13:03,637 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/splunk
+2025-08-03 07:13:03,693 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:13:04,754 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:13:06,808 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:13:06,808 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/splunk after 3 attempts
+2025-08-03 07:13:07,812 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/elastic
+2025-08-03 07:13:09,241 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/mongodb
+2025-08-03 07:13:10,888 - utils - INFO - Starting Lever scraping...
+2025-08-03 07:13:10,888 - utils - INFO - Scraping Lever: https://jobs.lever.co/netflix
+2025-08-03 07:13:11,372 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:13:12,659 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:13:14,954 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:13:14,955 - utils - ERROR - Failed to fetch https://jobs.lever.co/netflix after 3 attempts
+2025-08-03 07:13:15,957 - utils - INFO - Scraping Lever: https://jobs.lever.co/spotify
+2025-08-03 07:13:17,436 - utils - INFO - Scraping Lever: https://jobs.lever.co/slack
+2025-08-03 07:13:17,680 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:13:18,924 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:13:21,225 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:13:21,225 - utils - ERROR - Failed to fetch https://jobs.lever.co/slack after 3 attempts
+2025-08-03 07:13:22,227 - utils - INFO - Scraping Lever: https://jobs.lever.co/zoom
+2025-08-03 07:13:22,706 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:13:24,002 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:13:26,293 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:13:26,294 - utils - ERROR - Failed to fetch https://jobs.lever.co/zoom after 3 attempts
+2025-08-03 07:13:27,298 - utils - INFO - Scraping Lever: https://jobs.lever.co/uber
+2025-08-03 07:13:27,585 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:13:28,867 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:13:31,158 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:13:31,158 - utils - ERROR - Failed to fetch https://jobs.lever.co/uber after 3 attempts
+2025-08-03 07:13:32,163 - utils - INFO - Scraping Lever: https://jobs.lever.co/lyft
+2025-08-03 07:13:32,445 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:13:33,733 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:13:36,022 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:13:36,022 - utils - ERROR - Failed to fetch https://jobs.lever.co/lyft after 3 attempts
+2025-08-03 07:13:37,027 - utils - INFO - Scraping Lever: https://jobs.lever.co/airbnb
+2025-08-03 07:13:37,306 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:13:38,837 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:13:41,135 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:13:41,135 - utils - ERROR - Failed to fetch https://jobs.lever.co/airbnb after 3 attempts
+2025-08-03 07:13:42,137 - utils - INFO - Scraping Lever: https://jobs.lever.co/doordash
+2025-08-03 07:13:42,428 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:13:43,729 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:13:46,018 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:13:46,018 - utils - ERROR - Failed to fetch https://jobs.lever.co/doordash after 3 attempts
+2025-08-03 07:13:47,023 - utils - INFO - Scraping Lever: https://jobs.lever.co/instacart
+2025-08-03 07:13:47,301 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:13:48,580 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:13:50,879 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:13:50,879 - utils - ERROR - Failed to fetch https://jobs.lever.co/instacart after 3 attempts
+2025-08-03 07:13:51,884 - utils - INFO - Scraping Lever: https://jobs.lever.co/pinterest
+2025-08-03 07:13:52,177 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:13:53,565 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:13:55,863 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:13:55,863 - utils - ERROR - Failed to fetch https://jobs.lever.co/pinterest after 3 attempts
+2025-08-03 07:13:56,868 - utils - INFO - Scraping Lever: https://jobs.lever.co/snap
+2025-08-03 07:13:57,178 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:13:58,482 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:14:00,784 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:14:00,784 - utils - ERROR - Failed to fetch https://jobs.lever.co/snap after 3 attempts
+2025-08-03 07:14:01,785 - utils - INFO - Scraping Lever: https://jobs.lever.co/twitter
+2025-08-03 07:14:02,172 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:14:03,435 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:14:03,924 - utils - INFO - Scan interrupted by user
+2025-08-03 07:14:51,478 - utils - INFO - Created 5 mock jobs for testing
+2025-08-03 07:14:51,480 - utils - ERROR - SMTP email failed: SMTP configuration incomplete
+2025-08-03 07:14:51,480 - utils - ERROR - Failed to send daily digest
+2025-08-03 07:14:51,480 - utils - WARNING - Email digest failed (check email configuration)
+2025-08-03 07:14:51,480 - utils - INFO - Skipping sheets test - service account not configured
+2025-08-03 07:14:51,480 - utils - INFO - Full pipeline test completed
+2025-08-03 07:14:55,116 - utils - INFO - Google Sheets credentials not configured - skipping sheets functionality
+2025-08-03 07:14:55,118 - utils - INFO - Infrastructure Hiring Scanner initialized
+2025-08-03 07:14:55,118 - utils - INFO - Testing scanner components...
+2025-08-03 07:14:55,118 - utils - INFO - Testing scraper...
+2025-08-03 07:14:55,118 - utils - INFO - Starting Greenhouse scraping...
+2025-08-03 07:14:55,118 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/stripe
+2025-08-03 07:14:57,767 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/databricks
+2025-08-03 07:14:59,335 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/snowflake
+2025-08-03 07:14:59,388 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:15:00,444 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:15:02,500 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:15:02,500 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/snowflake after 3 attempts
+2025-08-03 07:15:03,504 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/palantir
+2025-08-03 07:15:03,555 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:15:04,621 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:15:06,755 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:15:06,755 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/palantir after 3 attempts
+2025-08-03 07:15:07,760 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/robinhood
+2025-08-03 07:15:09,274 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/coinbase
+2025-08-03 07:15:09,484 - utils - WARNING - Request failed (attempt 1): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:15:10,628 - utils - WARNING - Request failed (attempt 2): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:15:12,779 - utils - WARNING - Request failed (attempt 3): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:15:12,779 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/coinbase after 3 attempts
+2025-08-03 07:15:13,786 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/plaid
+2025-08-03 07:15:13,842 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:15:14,898 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:15:16,956 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:15:16,956 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/plaid after 3 attempts
+2025-08-03 07:15:17,961 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/figma
+2025-08-03 07:15:19,670 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/notion
+2025-08-03 07:15:19,739 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:15:20,799 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:15:22,856 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:15:22,856 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/notion after 3 attempts
+2025-08-03 07:15:23,862 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/airtable
+2025-08-03 07:15:25,056 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/linear
+2025-08-03 07:15:25,122 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:15:26,189 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:15:28,254 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:15:28,254 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/linear after 3 attempts
+2025-08-03 07:15:29,260 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/vercel
+2025-08-03 07:15:30,572 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/netlify
+2025-08-03 07:15:31,745 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/cloudflare
+2025-08-03 07:15:33,317 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/fastly
+2025-08-03 07:15:34,475 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/datadog
+2025-08-03 07:15:35,705 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/newrelic
+2025-08-03 07:15:37,033 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/splunk
+2025-08-03 07:15:37,090 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:15:38,154 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:15:40,218 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:15:40,218 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/splunk after 3 attempts
+2025-08-03 07:15:41,220 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/elastic
+2025-08-03 07:15:42,637 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/mongodb
+2025-08-03 07:15:43,998 - utils - INFO - Starting Lever scraping...
+2025-08-03 07:15:43,999 - utils - INFO - Scraping Lever: https://jobs.lever.co/netflix
+2025-08-03 07:15:44,610 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:15:45,926 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:15:48,236 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:15:48,236 - utils - ERROR - Failed to fetch https://jobs.lever.co/netflix after 3 attempts
+2025-08-03 07:15:49,241 - utils - INFO - Scraping Lever: https://jobs.lever.co/spotify
+2025-08-03 07:15:50,732 - utils - INFO - Scraping Lever: https://jobs.lever.co/slack
+2025-08-03 07:15:50,966 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:15:52,950 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:15:55,247 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:15:55,247 - utils - ERROR - Failed to fetch https://jobs.lever.co/slack after 3 attempts
+2025-08-03 07:15:56,251 - utils - INFO - Scraping Lever: https://jobs.lever.co/zoom
+2025-08-03 07:15:56,541 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:15:57,828 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:16:00,124 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:16:00,124 - utils - ERROR - Failed to fetch https://jobs.lever.co/zoom after 3 attempts
+2025-08-03 07:16:01,128 - utils - INFO - Scraping Lever: https://jobs.lever.co/uber
+2025-08-03 07:16:01,421 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:16:02,713 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:16:05,010 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:16:05,010 - utils - ERROR - Failed to fetch https://jobs.lever.co/uber after 3 attempts
+2025-08-03 07:16:06,015 - utils - INFO - Scraping Lever: https://jobs.lever.co/lyft
+2025-08-03 07:16:06,304 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:16:07,589 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:16:09,891 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:16:09,891 - utils - ERROR - Failed to fetch https://jobs.lever.co/lyft after 3 attempts
+2025-08-03 07:16:10,893 - utils - INFO - Scraping Lever: https://jobs.lever.co/airbnb
+2025-08-03 07:16:11,176 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:16:12,462 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:16:14,765 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:16:14,765 - utils - ERROR - Failed to fetch https://jobs.lever.co/airbnb after 3 attempts
+2025-08-03 07:16:15,769 - utils - INFO - Scraping Lever: https://jobs.lever.co/doordash
+2025-08-03 07:16:16,057 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:16:17,349 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:16:19,647 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:16:19,648 - utils - ERROR - Failed to fetch https://jobs.lever.co/doordash after 3 attempts
+2025-08-03 07:16:20,648 - utils - INFO - Scraping Lever: https://jobs.lever.co/instacart
+2025-08-03 07:16:20,939 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:16:22,227 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:16:24,524 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:16:24,524 - utils - ERROR - Failed to fetch https://jobs.lever.co/instacart after 3 attempts
+2025-08-03 07:16:25,529 - utils - INFO - Scraping Lever: https://jobs.lever.co/pinterest
+2025-08-03 07:16:25,812 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:16:27,099 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:16:29,412 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:16:29,412 - utils - ERROR - Failed to fetch https://jobs.lever.co/pinterest after 3 attempts
+2025-08-03 07:16:30,413 - utils - INFO - Scraping Lever: https://jobs.lever.co/snap
+2025-08-03 07:16:30,698 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:16:32,007 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:16:34,306 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:16:34,307 - utils - ERROR - Failed to fetch https://jobs.lever.co/snap after 3 attempts
+2025-08-03 07:16:35,310 - utils - INFO - Scraping Lever: https://jobs.lever.co/twitter
+2025-08-03 07:16:35,594 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:16:36,886 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:16:39,242 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:16:39,243 - utils - ERROR - Failed to fetch https://jobs.lever.co/twitter after 3 attempts
+2025-08-03 07:16:40,248 - utils - INFO - Scraping Lever: https://jobs.lever.co/linkedin
+2025-08-03 07:16:41,552 - utils - INFO - Scraping Lever: https://jobs.lever.co/salesforce
+2025-08-03 07:16:41,814 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:16:43,078 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:16:45,377 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:16:45,377 - utils - ERROR - Failed to fetch https://jobs.lever.co/salesforce after 3 attempts
+2025-08-03 07:16:46,381 - utils - INFO - Scraping Lever: https://jobs.lever.co/workday
+2025-08-03 07:16:46,663 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:16:47,957 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:16:50,256 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:16:50,256 - utils - ERROR - Failed to fetch https://jobs.lever.co/workday after 3 attempts
+2025-08-03 07:16:51,261 - utils - INFO - Scraping Lever: https://jobs.lever.co/servicenow
+2025-08-03 07:16:51,552 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:16:52,843 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:16:55,259 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:16:55,259 - utils - ERROR - Failed to fetch https://jobs.lever.co/servicenow after 3 attempts
+2025-08-03 07:16:56,264 - utils - INFO - Scraping Lever: https://jobs.lever.co/atlassian
+2025-08-03 07:16:56,564 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:16:57,883 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:17:00,182 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:17:00,183 - utils - ERROR - Failed to fetch https://jobs.lever.co/atlassian after 3 attempts
+2025-08-03 07:17:01,184 - utils - INFO - Scraping Lever: https://jobs.lever.co/box
+2025-08-03 07:17:01,789 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:17:03,088 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:17:05,546 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:17:05,546 - utils - ERROR - Failed to fetch https://jobs.lever.co/box after 3 attempts
+2025-08-03 07:17:06,551 - utils - INFO - Scraping Lever: https://jobs.lever.co/dropbox
+2025-08-03 07:17:07,114 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/dropbox
+2025-08-03 07:17:08,442 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/dropbox
+2025-08-03 07:17:10,736 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/dropbox
+2025-08-03 07:17:10,736 - utils - ERROR - Failed to fetch https://jobs.lever.co/dropbox after 3 attempts
+2025-08-03 07:17:11,741 - utils - INFO - Scraping Lever: https://jobs.lever.co/twilio
+2025-08-03 07:17:12,825 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/twilio
+2025-08-03 07:17:14,112 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/twilio
+2025-08-03 07:17:16,466 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/twilio
+2025-08-03 07:17:16,466 - utils - ERROR - Failed to fetch https://jobs.lever.co/twilio after 3 attempts
+2025-08-03 07:17:17,467 - utils - INFO - Starting Ashby scraping...
+2025-08-03 07:17:17,467 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/retool
+2025-08-03 07:17:18,745 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/supabase
+2025-08-03 07:17:19,918 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/planetscale
+2025-08-03 07:17:21,024 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/railway
+2025-08-03 07:17:22,165 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/render
+2025-08-03 07:17:23,339 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/fly
+2025-08-03 07:17:24,438 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/vercel
+2025-08-03 07:17:25,601 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/netlify
+2025-08-03 07:17:26,704 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/cloudflare
+2025-08-03 07:17:27,802 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/fastly
+2025-08-03 07:17:28,901 - utils - INFO - Total jobs found: 0
+2025-08-03 07:17:28,902 - utils - INFO - Scraper test: Found 0 jobs
+2025-08-03 07:17:28,902 - utils - INFO - Skipping sheets writer test - not configured
+2025-08-03 07:17:28,902 - utils - INFO - Testing email digest...
+2025-08-03 07:17:28,902 - utils - INFO - All component tests completed successfully
+2025-08-03 07:21:17,054 - utils - INFO - Created 5 mock jobs for testing
+2025-08-03 07:21:17,056 - utils - ERROR - SMTP email failed: SMTP configuration incomplete
+2025-08-03 07:21:17,056 - utils - ERROR - Failed to send daily digest
+2025-08-03 07:21:17,056 - utils - WARNING - Email digest failed (check email configuration)
+2025-08-03 07:21:17,056 - utils - INFO - Skipping sheets test - service account not configured
+2025-08-03 07:21:17,056 - utils - INFO - Full pipeline test completed
+2025-08-03 07:21:26,211 - utils - INFO - Created 5 mock jobs for testing
+2025-08-03 07:21:26,213 - utils - ERROR - SMTP email failed: SMTP configuration incomplete
+2025-08-03 07:21:26,213 - utils - ERROR - Failed to send daily digest
+2025-08-03 07:21:26,213 - utils - WARNING - Email digest failed (check email configuration)
+2025-08-03 07:21:26,213 - utils - INFO - Skipping sheets test - service account not configured
+2025-08-03 07:21:26,213 - utils - INFO - Full pipeline test completed
+2025-08-03 07:22:22,789 - utils - INFO - Created 5 mock jobs for testing
+2025-08-03 07:22:22,791 - utils - ERROR - SMTP email failed: SMTP configuration incomplete
+2025-08-03 07:22:22,791 - utils - ERROR - Failed to send daily digest
+2025-08-03 07:22:22,791 - utils - WARNING - Email digest failed (check email configuration)
+2025-08-03 07:22:22,791 - utils - INFO - Skipping sheets test - service account not configured
+2025-08-03 07:22:22,791 - utils - INFO - Full pipeline test completed
+2025-08-03 07:22:25,866 - utils - INFO - Google Sheets credentials not configured - skipping sheets functionality
+2025-08-03 07:22:25,868 - utils - INFO - Infrastructure Hiring Scanner initialized
+2025-08-03 07:22:25,868 - utils - INFO - Testing scanner components...
+2025-08-03 07:22:25,868 - utils - INFO - Testing scraper...
+2025-08-03 07:22:25,868 - utils - INFO - Starting Greenhouse scraping...
+2025-08-03 07:22:25,868 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/stripe
+2025-08-03 07:22:28,509 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/databricks
+2025-08-03 07:22:30,015 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/snowflake
+2025-08-03 07:22:30,073 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:22:31,132 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:22:33,190 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:22:33,191 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/snowflake after 3 attempts
+2025-08-03 07:22:34,192 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/palantir
+2025-08-03 07:22:34,247 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:22:35,300 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:22:37,362 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:22:37,362 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/palantir after 3 attempts
+2025-08-03 07:22:38,368 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/robinhood
+2025-08-03 07:22:40,724 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/coinbase
+2025-08-03 07:22:40,953 - utils - WARNING - Request failed (attempt 1): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:22:42,095 - utils - WARNING - Request failed (attempt 2): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:22:44,240 - utils - WARNING - Request failed (attempt 3): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:22:44,240 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/coinbase after 3 attempts
+2025-08-03 07:22:45,247 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/plaid
+2025-08-03 07:22:45,300 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:22:46,362 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:22:48,429 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:22:48,429 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/plaid after 3 attempts
+2025-08-03 07:22:49,432 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/figma
+2025-08-03 07:22:50,871 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/notion
+2025-08-03 07:22:50,917 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:22:51,970 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:22:54,023 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:22:54,023 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/notion after 3 attempts
+2025-08-03 07:22:55,025 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/airtable
+2025-08-03 07:22:56,213 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/linear
+2025-08-03 07:22:56,264 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:23:01,995 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:23:04,055 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:23:04,056 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/linear after 3 attempts
+2025-08-03 07:23:05,059 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/vercel
+2025-08-03 07:23:07,314 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/netlify
+2025-08-03 07:23:10,194 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/cloudflare
+2025-08-03 07:23:12,093 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/fastly
+2025-08-03 07:23:13,226 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/datadog
+2025-08-03 07:23:14,367 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/newrelic
+2025-08-03 07:23:15,654 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/splunk
+2025-08-03 07:23:17,560 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:23:18,620 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:23:20,677 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:23:20,677 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/splunk after 3 attempts
+2025-08-03 07:23:21,682 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/elastic
+2025-08-03 07:23:23,205 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/mongodb
+2025-08-03 07:23:24,949 - utils - INFO - Starting Lever scraping...
+2025-08-03 07:23:24,949 - utils - INFO - Scraping Lever: https://jobs.lever.co/netflix
+2025-08-03 07:23:25,429 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:23:26,720 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:23:29,013 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:23:29,013 - utils - ERROR - Failed to fetch https://jobs.lever.co/netflix after 3 attempts
+2025-08-03 07:23:30,018 - utils - INFO - Scraping Lever: https://jobs.lever.co/spotify
+2025-08-03 07:23:31,530 - utils - INFO - Scraping Lever: https://jobs.lever.co/slack
+2025-08-03 07:23:31,765 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:23:33,012 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:23:35,316 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:23:35,316 - utils - ERROR - Failed to fetch https://jobs.lever.co/slack after 3 attempts
+2025-08-03 07:23:36,318 - utils - INFO - Scraping Lever: https://jobs.lever.co/zoom
+2025-08-03 07:23:36,606 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:23:37,900 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:23:40,194 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:23:40,195 - utils - ERROR - Failed to fetch https://jobs.lever.co/zoom after 3 attempts
+2025-08-03 07:23:41,200 - utils - INFO - Scraping Lever: https://jobs.lever.co/uber
+2025-08-03 07:23:41,494 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:23:42,788 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:23:45,084 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:23:45,084 - utils - ERROR - Failed to fetch https://jobs.lever.co/uber after 3 attempts
+2025-08-03 07:23:46,087 - utils - INFO - Scraping Lever: https://jobs.lever.co/lyft
+2025-08-03 07:23:46,371 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:23:47,664 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:23:49,959 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:23:49,959 - utils - ERROR - Failed to fetch https://jobs.lever.co/lyft after 3 attempts
+2025-08-03 07:23:50,965 - utils - INFO - Scraping Lever: https://jobs.lever.co/airbnb
+2025-08-03 07:23:51,249 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:23:52,534 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:23:54,829 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:23:54,829 - utils - ERROR - Failed to fetch https://jobs.lever.co/airbnb after 3 attempts
+2025-08-03 07:23:55,833 - utils - INFO - Scraping Lever: https://jobs.lever.co/doordash
+2025-08-03 07:23:56,117 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:23:57,536 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:23:59,822 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:23:59,822 - utils - ERROR - Failed to fetch https://jobs.lever.co/doordash after 3 attempts
+2025-08-03 07:24:00,823 - utils - INFO - Scraping Lever: https://jobs.lever.co/instacart
+2025-08-03 07:24:01,107 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:24:02,393 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:24:04,696 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:24:04,696 - utils - ERROR - Failed to fetch https://jobs.lever.co/instacart after 3 attempts
+2025-08-03 07:24:05,701 - utils - INFO - Scraping Lever: https://jobs.lever.co/pinterest
+2025-08-03 07:24:05,985 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:24:07,271 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:24:09,562 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:24:09,562 - utils - ERROR - Failed to fetch https://jobs.lever.co/pinterest after 3 attempts
+2025-08-03 07:24:10,567 - utils - INFO - Scraping Lever: https://jobs.lever.co/snap
+2025-08-03 07:24:10,993 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:24:12,597 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:24:14,840 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:24:14,840 - utils - ERROR - Failed to fetch https://jobs.lever.co/snap after 3 attempts
+2025-08-03 07:24:15,846 - utils - INFO - Scraping Lever: https://jobs.lever.co/twitter
+2025-08-03 07:24:16,080 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:24:17,320 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:24:20,407 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:24:20,407 - utils - ERROR - Failed to fetch https://jobs.lever.co/twitter after 3 attempts
+2025-08-03 07:24:21,412 - utils - INFO - Scraping Lever: https://jobs.lever.co/linkedin
+2025-08-03 07:24:23,309 - utils - INFO - Scraping Lever: https://jobs.lever.co/salesforce
+2025-08-03 07:24:23,543 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:24:24,786 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:24:27,073 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:24:27,073 - utils - ERROR - Failed to fetch https://jobs.lever.co/salesforce after 3 attempts
+2025-08-03 07:24:28,076 - utils - INFO - Scraping Lever: https://jobs.lever.co/workday
+2025-08-03 07:24:28,363 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:24:29,651 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:24:31,943 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:24:31,943 - utils - ERROR - Failed to fetch https://jobs.lever.co/workday after 3 attempts
+2025-08-03 07:24:32,948 - utils - INFO - Scraping Lever: https://jobs.lever.co/servicenow
+2025-08-03 07:24:33,232 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:24:34,516 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:24:37,146 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:24:37,146 - utils - ERROR - Failed to fetch https://jobs.lever.co/servicenow after 3 attempts
+2025-08-03 07:24:38,148 - utils - INFO - Scraping Lever: https://jobs.lever.co/atlassian
+2025-08-03 07:24:38,431 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:24:39,725 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:24:42,022 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:24:42,022 - utils - ERROR - Failed to fetch https://jobs.lever.co/atlassian after 3 attempts
+2025-08-03 07:24:43,027 - utils - INFO - Scraping Lever: https://jobs.lever.co/box
+2025-08-03 07:24:43,369 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:24:44,673 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:24:47,023 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:24:47,023 - utils - ERROR - Failed to fetch https://jobs.lever.co/box after 3 attempts
+2025-08-03 07:24:48,024 - utils - INFO - Scraping Lever: https://jobs.lever.co/dropbox
+2025-08-03 07:24:48,913 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/dropbox
+2025-08-03 07:24:50,196 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/dropbox
+2025-08-03 07:24:52,490 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/dropbox
+2025-08-03 07:24:52,491 - utils - ERROR - Failed to fetch https://jobs.lever.co/dropbox after 3 attempts
+2025-08-03 07:24:53,496 - utils - INFO - Scraping Lever: https://jobs.lever.co/twilio
+2025-08-03 07:24:53,785 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/twilio
+2025-08-03 07:24:55,071 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/twilio
+2025-08-03 07:24:57,366 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/twilio
+2025-08-03 07:24:57,367 - utils - ERROR - Failed to fetch https://jobs.lever.co/twilio after 3 attempts
+2025-08-03 07:24:58,372 - utils - INFO - Starting Ashby scraping...
+2025-08-03 07:24:58,372 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/retool
+2025-08-03 07:24:59,660 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/supabase
+2025-08-03 07:25:00,817 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/planetscale
+2025-08-03 07:25:01,920 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/railway
+2025-08-03 07:25:03,055 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/render
+2025-08-03 07:25:04,211 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/fly
+2025-08-03 07:25:05,318 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/vercel
+2025-08-03 07:25:06,520 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/netlify
+2025-08-03 07:25:07,626 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/cloudflare
+2025-08-03 07:25:08,742 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/fastly
+2025-08-03 07:25:09,846 - utils - INFO - Total jobs found: 0
+2025-08-03 07:25:09,846 - utils - INFO - Scraper test: Found 0 jobs
+2025-08-03 07:25:09,846 - utils - INFO - Skipping sheets writer test - not configured
+2025-08-03 07:25:09,846 - utils - INFO - Testing email digest...
+2025-08-03 07:25:09,846 - utils - INFO - All component tests completed successfully
+2025-08-03 07:30:07,801 - utils - INFO - Created 5 mock jobs for testing
+2025-08-03 07:30:07,803 - utils - ERROR - SMTP email failed: SMTP configuration incomplete
+2025-08-03 07:30:07,803 - utils - ERROR - Failed to send daily digest
+2025-08-03 07:30:07,803 - utils - WARNING - Email digest failed (check email configuration)
+2025-08-03 07:30:07,803 - utils - INFO - Skipping sheets test - service account not configured
+2025-08-03 07:30:07,803 - utils - INFO - Full pipeline test completed
+2025-08-03 07:30:12,804 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/stripe
+2025-08-03 07:30:12,805 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/databricks
+2025-08-03 07:30:12,805 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/snowflake
+2025-08-03 07:30:12,805 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/palantir
+2025-08-03 07:30:12,805 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/robinhood
+2025-08-03 07:30:12,805 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/coinbase
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/plaid
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/figma
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/notion
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/airtable
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/linear
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/vercel
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/netlify
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/cloudflare
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/fastly
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/datadog
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/newrelic
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/splunk
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/elastic
+2025-08-03 07:30:12,806 - utils - INFO - Scraping greenhouse: https://boards.greenhouse.io/mongodb
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/netflix
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/spotify
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/slack
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/zoom
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/uber
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/lyft
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/airbnb
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/doordash
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/instacart
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/pinterest
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/snap
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/twitter
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/linkedin
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/salesforce
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/workday
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/servicenow
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/atlassian
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/box
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/dropbox
+2025-08-03 07:30:12,806 - utils - INFO - Scraping lever: https://jobs.lever.co/twilio
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/retool
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/supabase
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/planetscale
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/railway
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/render
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/fly
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/vercel
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/netlify
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/cloudflare
+2025-08-03 07:30:12,806 - utils - INFO - Scraping ashby: https://jobs.ashbyhq.com/fastly
+2025-08-03 07:30:13,284 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,287 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,288 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,288 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,296 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,296 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,296 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,297 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,297 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,297 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,887 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,887 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,887 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,891 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,895 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,896 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,896 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,896 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,897 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:13,897 - utils - WARNING - Request failed (attempt 1): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,366 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,367 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,370 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,371 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,371 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,382 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,383 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,383 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,386 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,386 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,958 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,960 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,960 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,960 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,965 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,973 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,974 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,974 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,974 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:14,976 - utils - WARNING - Request failed (attempt 2): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,179 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,184 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,185 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,185 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,185 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,185 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,186 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,187 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,191 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:15,191 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,155 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,158 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,160 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,161 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,163 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,163 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,163 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,164 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,164 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,169 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,437 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,437 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/stripe after 3 attempts
+2025-08-03 07:30:16,437 - utils - INFO - Scraped greenhouse/stripe: 0 jobs in 3.63s
+2025-08-03 07:30:16,437 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,438 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/plaid after 3 attempts
+2025-08-03 07:30:16,438 - utils - INFO - Scraped greenhouse/plaid: 0 jobs in 3.63s
+2025-08-03 07:30:16,438 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,438 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/snowflake after 3 attempts
+2025-08-03 07:30:16,438 - utils - INFO - Scraped greenhouse/snowflake: 0 jobs in 3.63s
+2025-08-03 07:30:16,441 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,441 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/palantir after 3 attempts
+2025-08-03 07:30:16,441 - utils - INFO - Scraped greenhouse/palantir: 0 jobs in 3.64s
+2025-08-03 07:30:16,442 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,442 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/figma after 3 attempts
+2025-08-03 07:30:16,442 - utils - INFO - Scraped greenhouse/figma: 0 jobs in 3.64s
+2025-08-03 07:30:16,451 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,451 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/notion after 3 attempts
+2025-08-03 07:30:16,452 - utils - INFO - Scraped greenhouse/notion: 0 jobs in 3.65s
+2025-08-03 07:30:16,452 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,452 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/robinhood after 3 attempts
+2025-08-03 07:30:16,452 - utils - INFO - Scraped greenhouse/robinhood: 0 jobs in 3.65s
+2025-08-03 07:30:16,458 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,458 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/airtable after 3 attempts
+2025-08-03 07:30:16,458 - utils - INFO - Scraped greenhouse/airtable: 0 jobs in 3.65s
+2025-08-03 07:30:16,460 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,460 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/coinbase after 3 attempts
+2025-08-03 07:30:16,460 - utils - INFO - Scraped greenhouse/coinbase: 0 jobs in 3.65s
+2025-08-03 07:30:16,460 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,460 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/databricks after 3 attempts
+2025-08-03 07:30:16,460 - utils - INFO - Scraped greenhouse/databricks: 0 jobs in 3.65s
+2025-08-03 07:30:16,508 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,510 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,510 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,512 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,512 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,518 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,519 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,519 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,520 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,521 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,904 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,905 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,910 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,913 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,914 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,914 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,914 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,915 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,915 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:16,915 - utils - WARNING - Request failed (attempt 1): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,031 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,031 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/datadog after 3 attempts
+2025-08-03 07:30:17,031 - utils - INFO - Scraped greenhouse/datadog: 0 jobs in 4.22s
+2025-08-03 07:30:17,033 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,033 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/newrelic after 3 attempts
+2025-08-03 07:30:17,033 - utils - INFO - Scraped greenhouse/newrelic: 0 jobs in 4.23s
+2025-08-03 07:30:17,035 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,035 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/mongodb after 3 attempts
+2025-08-03 07:30:17,035 - utils - INFO - Scraped greenhouse/mongodb: 0 jobs in 4.23s
+2025-08-03 07:30:17,036 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,036 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/cloudflare after 3 attempts
+2025-08-03 07:30:17,036 - utils - INFO - Scraped greenhouse/cloudflare: 0 jobs in 4.23s
+2025-08-03 07:30:17,036 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,036 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/linear after 3 attempts
+2025-08-03 07:30:17,036 - utils - INFO - Scraped greenhouse/linear: 0 jobs in 4.23s
+2025-08-03 07:30:17,044 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,045 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/splunk after 3 attempts
+2025-08-03 07:30:17,045 - utils - INFO - Scraped greenhouse/splunk: 0 jobs in 4.24s
+2025-08-03 07:30:17,053 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,053 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/fastly after 3 attempts
+2025-08-03 07:30:17,053 - utils - INFO - Scraped greenhouse/fastly: 0 jobs in 4.25s
+2025-08-03 07:30:17,053 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,053 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/elastic after 3 attempts
+2025-08-03 07:30:17,053 - utils - INFO - Scraped greenhouse/elastic: 0 jobs in 4.25s
+2025-08-03 07:30:17,054 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,054 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/netlify after 3 attempts
+2025-08-03 07:30:17,054 - utils - INFO - Scraped greenhouse/netlify: 0 jobs in 4.25s
+2025-08-03 07:30:17,054 - utils - WARNING - Request failed (attempt 3): Cannot connect to host boards.greenhouse.io:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,054 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/vercel after 3 attempts
+2025-08-03 07:30:17,054 - utils - INFO - Scraped greenhouse/vercel: 0 jobs in 4.25s
+2025-08-03 07:30:17,514 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,515 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,516 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,517 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,518 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,518 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,518 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,518 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,518 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,518 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,981 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,984 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,984 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,993 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,994 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,994 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,995 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,997 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,998 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:17,998 - utils - WARNING - Request failed (attempt 2): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,839 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,839 - utils - ERROR - Failed to fetch https://jobs.lever.co/slack after 3 attempts
+2025-08-03 07:30:18,839 - utils - INFO - Scraped lever/slack: 0 jobs in 6.03s
+2025-08-03 07:30:18,845 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,846 - utils - ERROR - Failed to fetch https://jobs.lever.co/instacart after 3 attempts
+2025-08-03 07:30:18,846 - utils - INFO - Scraped lever/instacart: 0 jobs in 6.04s
+2025-08-03 07:30:18,848 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,848 - utils - ERROR - Failed to fetch https://jobs.lever.co/netflix after 3 attempts
+2025-08-03 07:30:18,848 - utils - INFO - Scraped lever/netflix: 0 jobs in 6.04s
+2025-08-03 07:30:18,850 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,850 - utils - ERROR - Failed to fetch https://jobs.lever.co/airbnb after 3 attempts
+2025-08-03 07:30:18,850 - utils - INFO - Scraped lever/airbnb: 0 jobs in 6.04s
+2025-08-03 07:30:18,852 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,852 - utils - ERROR - Failed to fetch https://jobs.lever.co/uber after 3 attempts
+2025-08-03 07:30:18,852 - utils - INFO - Scraped lever/uber: 0 jobs in 6.05s
+2025-08-03 07:30:18,854 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,854 - utils - ERROR - Failed to fetch https://jobs.lever.co/doordash after 3 attempts
+2025-08-03 07:30:18,854 - utils - INFO - Scraped lever/doordash: 0 jobs in 6.05s
+2025-08-03 07:30:18,856 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,856 - utils - ERROR - Failed to fetch https://jobs.lever.co/zoom after 3 attempts
+2025-08-03 07:30:18,856 - utils - INFO - Scraped lever/zoom: 0 jobs in 6.05s
+2025-08-03 07:30:18,864 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,864 - utils - ERROR - Failed to fetch https://jobs.lever.co/lyft after 3 attempts
+2025-08-03 07:30:18,864 - utils - INFO - Scraped lever/lyft: 0 jobs in 6.06s
+2025-08-03 07:30:18,867 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,867 - utils - ERROR - Failed to fetch https://jobs.lever.co/pinterest after 3 attempts
+2025-08-03 07:30:18,867 - utils - INFO - Scraped lever/pinterest: 0 jobs in 6.06s
+2025-08-03 07:30:18,867 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:18,867 - utils - ERROR - Failed to fetch https://jobs.lever.co/spotify after 3 attempts
+2025-08-03 07:30:18,867 - utils - INFO - Scraped lever/spotify: 0 jobs in 6.06s
+2025-08-03 07:30:19,838 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,839 - utils - ERROR - Failed to fetch https://jobs.lever.co/snap after 3 attempts
+2025-08-03 07:30:19,839 - utils - INFO - Scraped lever/snap: 0 jobs in 7.03s
+2025-08-03 07:30:19,852 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,852 - utils - ERROR - Failed to fetch https://jobs.lever.co/workday after 3 attempts
+2025-08-03 07:30:19,852 - utils - INFO - Scraped lever/workday: 0 jobs in 7.05s
+2025-08-03 07:30:19,854 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,854 - utils - ERROR - Failed to fetch https://jobs.lever.co/servicenow after 3 attempts
+2025-08-03 07:30:19,854 - utils - INFO - Scraped lever/servicenow: 0 jobs in 7.05s
+2025-08-03 07:30:19,854 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,854 - utils - ERROR - Failed to fetch https://jobs.lever.co/box after 3 attempts
+2025-08-03 07:30:19,854 - utils - INFO - Scraped lever/box: 0 jobs in 7.05s
+2025-08-03 07:30:19,855 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,855 - utils - ERROR - Failed to fetch https://jobs.lever.co/atlassian after 3 attempts
+2025-08-03 07:30:19,855 - utils - INFO - Scraped lever/atlassian: 0 jobs in 7.05s
+2025-08-03 07:30:19,855 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,855 - utils - ERROR - Failed to fetch https://jobs.lever.co/dropbox after 3 attempts
+2025-08-03 07:30:19,855 - utils - INFO - Scraped lever/dropbox: 0 jobs in 7.05s
+2025-08-03 07:30:19,856 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,856 - utils - ERROR - Failed to fetch https://jobs.lever.co/linkedin after 3 attempts
+2025-08-03 07:30:19,856 - utils - INFO - Scraped lever/linkedin: 0 jobs in 7.05s
+2025-08-03 07:30:19,856 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,856 - utils - ERROR - Failed to fetch https://jobs.lever.co/twilio after 3 attempts
+2025-08-03 07:30:19,856 - utils - INFO - Scraped lever/twilio: 0 jobs in 7.05s
+2025-08-03 07:30:19,857 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,857 - utils - ERROR - Failed to fetch https://jobs.lever.co/salesforce after 3 attempts
+2025-08-03 07:30:19,857 - utils - INFO - Scraped lever/salesforce: 0 jobs in 7.05s
+2025-08-03 07:30:19,857 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.lever.co:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:19,857 - utils - ERROR - Failed to fetch https://jobs.lever.co/twitter after 3 attempts
+2025-08-03 07:30:19,858 - utils - INFO - Scraped lever/twitter: 0 jobs in 7.05s
+2025-08-03 07:30:20,064 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,064 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/retool after 3 attempts
+2025-08-03 07:30:20,064 - utils - INFO - Scraped ashby/retool: 0 jobs in 7.26s
+2025-08-03 07:30:20,064 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,064 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/fly after 3 attempts
+2025-08-03 07:30:20,064 - utils - INFO - Scraped ashby/fly: 0 jobs in 7.26s
+2025-08-03 07:30:20,065 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,065 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/netlify after 3 attempts
+2025-08-03 07:30:20,065 - utils - INFO - Scraped ashby/netlify: 0 jobs in 7.26s
+2025-08-03 07:30:20,068 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,068 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/render after 3 attempts
+2025-08-03 07:30:20,068 - utils - INFO - Scraped ashby/render: 0 jobs in 7.26s
+2025-08-03 07:30:20,074 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,074 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/cloudflare after 3 attempts
+2025-08-03 07:30:20,074 - utils - INFO - Scraped ashby/cloudflare: 0 jobs in 7.27s
+2025-08-03 07:30:20,076 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,076 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/fastly after 3 attempts
+2025-08-03 07:30:20,076 - utils - INFO - Scraped ashby/fastly: 0 jobs in 7.27s
+2025-08-03 07:30:20,080 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,080 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/planetscale after 3 attempts
+2025-08-03 07:30:20,080 - utils - INFO - Scraped ashby/planetscale: 0 jobs in 7.27s
+2025-08-03 07:30:20,080 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,080 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/railway after 3 attempts
+2025-08-03 07:30:20,080 - utils - INFO - Scraped ashby/railway: 0 jobs in 7.27s
+2025-08-03 07:30:20,083 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,083 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/supabase after 3 attempts
+2025-08-03 07:30:20,083 - utils - INFO - Scraped ashby/supabase: 0 jobs in 7.28s
+2025-08-03 07:30:20,087 - utils - WARNING - Request failed (attempt 3): Cannot connect to host jobs.ashbyhq.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1002)')]
+2025-08-03 07:30:20,087 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/vercel after 3 attempts
+2025-08-03 07:30:20,087 - utils - INFO - Scraped ashby/vercel: 0 jobs in 7.28s
+2025-08-03 07:30:20,087 - utils - INFO - Total jobs found: 0
+2025-08-03 07:31:17,628 - utils - INFO - Created 5 mock jobs for testing
+2025-08-03 07:31:17,630 - utils - ERROR - SMTP email failed: SMTP configuration incomplete
+2025-08-03 07:31:17,630 - utils - ERROR - Failed to send daily digest
+2025-08-03 07:31:17,630 - utils - WARNING - Email digest failed (check email configuration)
+2025-08-03 07:31:17,630 - utils - INFO - Skipping sheets test - service account not configured
+2025-08-03 07:31:17,630 - utils - INFO - Full pipeline test completed
+2025-08-03 07:31:17,871 - utils - INFO - Google Sheets credentials not configured - skipping sheets functionality
+2025-08-03 07:31:17,873 - utils - INFO - Infrastructure Hiring Scanner initialized
+2025-08-03 07:31:17,873 - utils - INFO - Testing scanner components...
+2025-08-03 07:31:17,873 - utils - INFO - Testing scraper...
+2025-08-03 07:31:17,873 - utils - INFO - Starting Greenhouse scraping...
+2025-08-03 07:31:17,873 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/stripe
+2025-08-03 07:31:20,368 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/databricks
+2025-08-03 07:31:21,832 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/snowflake
+2025-08-03 07:31:21,892 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:31:22,952 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:31:25,009 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/snowflake
+2025-08-03 07:31:25,009 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/snowflake after 3 attempts
+2025-08-03 07:31:26,011 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/palantir
+2025-08-03 07:31:26,065 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:31:27,121 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:31:29,186 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/palantir
+2025-08-03 07:31:29,186 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/palantir after 3 attempts
+2025-08-03 07:31:30,188 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/robinhood
+2025-08-03 07:31:31,681 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/coinbase
+2025-08-03 07:31:31,931 - utils - WARNING - Request failed (attempt 1): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:31:33,113 - utils - WARNING - Request failed (attempt 2): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:31:35,249 - utils - WARNING - Request failed (attempt 3): 403 Client Error: Forbidden for url: https://www.coinbase.com/careers
+2025-08-03 07:31:35,249 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/coinbase after 3 attempts
+2025-08-03 07:31:36,253 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/plaid
+2025-08-03 07:31:36,303 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:31:37,365 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:31:39,421 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/plaid
+2025-08-03 07:31:39,421 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/plaid after 3 attempts
+2025-08-03 07:31:40,423 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/figma
+2025-08-03 07:31:41,864 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/notion
+2025-08-03 07:31:41,914 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:31:42,965 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:31:45,017 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/notion
+2025-08-03 07:31:45,017 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/notion after 3 attempts
+2025-08-03 07:31:46,023 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/airtable
+2025-08-03 07:31:47,228 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/linear
+2025-08-03 07:31:47,285 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:31:48,339 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:31:50,398 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/linear
+2025-08-03 07:31:50,398 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/linear after 3 attempts
+2025-08-03 07:31:51,402 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/vercel
+2025-08-03 07:31:52,643 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/netlify
+2025-08-03 07:31:53,793 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/cloudflare
+2025-08-03 07:31:55,277 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/fastly
+2025-08-03 07:31:56,417 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/datadog
+2025-08-03 07:31:57,621 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/newrelic
+2025-08-03 07:31:58,905 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/splunk
+2025-08-03 07:31:58,960 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:32:00,022 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:32:02,085 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://boards.greenhouse.io/splunk
+2025-08-03 07:32:02,085 - utils - ERROR - Failed to fetch https://boards.greenhouse.io/splunk after 3 attempts
+2025-08-03 07:32:03,090 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/elastic
+2025-08-03 07:32:04,531 - utils - INFO - Scraping Greenhouse: https://boards.greenhouse.io/mongodb
+2025-08-03 07:32:06,190 - utils - INFO - Starting Lever scraping...
+2025-08-03 07:32:06,191 - utils - INFO - Scraping Lever: https://jobs.lever.co/netflix
+2025-08-03 07:32:06,676 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:32:07,969 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:32:10,263 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/netflix
+2025-08-03 07:32:10,263 - utils - ERROR - Failed to fetch https://jobs.lever.co/netflix after 3 attempts
+2025-08-03 07:32:11,267 - utils - INFO - Scraping Lever: https://jobs.lever.co/spotify
+2025-08-03 07:32:12,921 - utils - INFO - Scraping Lever: https://jobs.lever.co/slack
+2025-08-03 07:32:13,177 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:32:14,421 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:32:16,707 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/slack
+2025-08-03 07:32:16,708 - utils - ERROR - Failed to fetch https://jobs.lever.co/slack after 3 attempts
+2025-08-03 07:32:17,713 - utils - INFO - Scraping Lever: https://jobs.lever.co/zoom
+2025-08-03 07:32:17,993 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:32:19,277 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:32:21,572 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/zoom
+2025-08-03 07:32:21,572 - utils - ERROR - Failed to fetch https://jobs.lever.co/zoom after 3 attempts
+2025-08-03 07:32:22,578 - utils - INFO - Scraping Lever: https://jobs.lever.co/uber
+2025-08-03 07:32:23,259 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:32:24,545 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:32:26,850 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/uber
+2025-08-03 07:32:26,850 - utils - ERROR - Failed to fetch https://jobs.lever.co/uber after 3 attempts
+2025-08-03 07:32:27,850 - utils - INFO - Scraping Lever: https://jobs.lever.co/lyft
+2025-08-03 07:32:28,134 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:32:29,419 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:32:31,723 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/lyft
+2025-08-03 07:32:31,723 - utils - ERROR - Failed to fetch https://jobs.lever.co/lyft after 3 attempts
+2025-08-03 07:32:32,726 - utils - INFO - Scraping Lever: https://jobs.lever.co/airbnb
+2025-08-03 07:32:33,009 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:32:34,295 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:32:36,580 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/airbnb
+2025-08-03 07:32:36,580 - utils - ERROR - Failed to fetch https://jobs.lever.co/airbnb after 3 attempts
+2025-08-03 07:32:37,585 - utils - INFO - Scraping Lever: https://jobs.lever.co/doordash
+2025-08-03 07:32:37,874 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:32:39,163 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:32:41,457 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/doordash
+2025-08-03 07:32:41,457 - utils - ERROR - Failed to fetch https://jobs.lever.co/doordash after 3 attempts
+2025-08-03 07:32:42,462 - utils - INFO - Scraping Lever: https://jobs.lever.co/instacart
+2025-08-03 07:32:42,742 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:32:44,024 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:32:46,936 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/instacart
+2025-08-03 07:32:46,937 - utils - ERROR - Failed to fetch https://jobs.lever.co/instacart after 3 attempts
+2025-08-03 07:32:47,942 - utils - INFO - Scraping Lever: https://jobs.lever.co/pinterest
+2025-08-03 07:32:48,071 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:32:49,206 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:32:51,497 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/pinterest
+2025-08-03 07:32:51,497 - utils - ERROR - Failed to fetch https://jobs.lever.co/pinterest after 3 attempts
+2025-08-03 07:32:52,503 - utils - INFO - Scraping Lever: https://jobs.lever.co/snap
+2025-08-03 07:32:52,731 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:32:53,960 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:32:56,390 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/snap
+2025-08-03 07:32:56,391 - utils - ERROR - Failed to fetch https://jobs.lever.co/snap after 3 attempts
+2025-08-03 07:32:57,396 - utils - INFO - Scraping Lever: https://jobs.lever.co/twitter
+2025-08-03 07:32:57,670 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:32:58,950 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:33:01,778 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/twitter
+2025-08-03 07:33:01,778 - utils - ERROR - Failed to fetch https://jobs.lever.co/twitter after 3 attempts
+2025-08-03 07:33:02,783 - utils - INFO - Scraping Lever: https://jobs.lever.co/linkedin
+2025-08-03 07:33:04,095 - utils - INFO - Scraping Lever: https://jobs.lever.co/salesforce
+2025-08-03 07:33:04,402 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:33:05,696 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:33:07,983 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/salesforce
+2025-08-03 07:33:07,983 - utils - ERROR - Failed to fetch https://jobs.lever.co/salesforce after 3 attempts
+2025-08-03 07:33:08,988 - utils - INFO - Scraping Lever: https://jobs.lever.co/workday
+2025-08-03 07:33:09,267 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:33:10,558 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:33:12,855 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/workday
+2025-08-03 07:33:12,855 - utils - ERROR - Failed to fetch https://jobs.lever.co/workday after 3 attempts
+2025-08-03 07:33:13,860 - utils - INFO - Scraping Lever: https://jobs.lever.co/servicenow
+2025-08-03 07:33:14,145 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:33:15,438 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:33:17,723 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/servicenow
+2025-08-03 07:33:17,724 - utils - ERROR - Failed to fetch https://jobs.lever.co/servicenow after 3 attempts
+2025-08-03 07:33:18,728 - utils - INFO - Scraping Lever: https://jobs.lever.co/atlassian
+2025-08-03 07:33:19,020 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:33:20,320 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:33:23,564 - utils - WARNING - Request failed (attempt 3): 404 Client Error: Not Found for url: https://jobs.lever.co/atlassian
+2025-08-03 07:33:23,580 - utils - ERROR - Failed to fetch https://jobs.lever.co/atlassian after 3 attempts
+2025-08-03 07:33:24,591 - utils - INFO - Scraping Lever: https://jobs.lever.co/box
+2025-08-03 07:33:24,817 - utils - WARNING - Request failed (attempt 1): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:33:25,958 - utils - WARNING - Request failed (attempt 2): 404 Client Error: Not Found for url: https://jobs.lever.co/box
+2025-08-03 07:44:43,765 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.lever.co', port=443): Read timed out. (read timeout=30)
+2025-08-03 07:44:43,766 - utils - ERROR - Failed to fetch https://jobs.lever.co/box after 3 attempts
+2025-08-03 07:44:44,770 - utils - INFO - Scraping Lever: https://jobs.lever.co/dropbox
+2025-08-03 07:45:14,814 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.lever.co', port=443): Read timed out. (read timeout=30)
+2025-08-03 07:45:15,824 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.lever.co', port=443): Max retries exceeded with url: /dropbox (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10d610>: Failed to resolve 'jobs.lever.co' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:17,832 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.lever.co', port=443): Max retries exceeded with url: /dropbox (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10ed50>: Failed to resolve 'jobs.lever.co' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:17,833 - utils - ERROR - Failed to fetch https://jobs.lever.co/dropbox after 3 attempts
+2025-08-03 07:45:18,838 - utils - INFO - Scraping Lever: https://jobs.lever.co/twilio
+2025-08-03 07:45:18,846 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.lever.co', port=443): Max retries exceeded with url: /twilio (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac202d0>: Failed to resolve 'jobs.lever.co' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:19,856 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.lever.co', port=443): Max retries exceeded with url: /twilio (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac20b10>: Failed to resolve 'jobs.lever.co' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:21,863 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.lever.co', port=443): Max retries exceeded with url: /twilio (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac22f50>: Failed to resolve 'jobs.lever.co' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:21,864 - utils - ERROR - Failed to fetch https://jobs.lever.co/twilio after 3 attempts
+2025-08-03 07:45:22,868 - utils - INFO - Starting Ashby scraping...
+2025-08-03 07:45:22,868 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/retool
+2025-08-03 07:45:22,875 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /retool (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac79590>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:23,884 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /retool (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb54d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:25,889 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /retool (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb7690>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:25,889 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/retool after 3 attempts
+2025-08-03 07:45:26,894 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/supabase
+2025-08-03 07:45:26,898 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /supabase (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10e250>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:27,908 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /supabase (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10c6d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:29,917 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /supabase (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac78e50>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:29,918 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/supabase after 3 attempts
+2025-08-03 07:45:30,922 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/planetscale
+2025-08-03 07:45:30,924 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /planetscale (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb6c10>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:31,933 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /planetscale (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb4f10>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:33,942 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /planetscale (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb2e50>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:33,942 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/planetscale after 3 attempts
+2025-08-03 07:45:34,947 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/railway
+2025-08-03 07:45:34,951 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /railway (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac219d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:35,959 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /railway (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10c090>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:37,968 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /railway (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10f490>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:37,968 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/railway after 3 attempts
+2025-08-03 07:45:38,973 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/render
+2025-08-03 07:45:38,978 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /render (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac21b10>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:39,987 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /render (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac21850>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:41,992 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /render (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac23910>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:41,992 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/render after 3 attempts
+2025-08-03 07:45:42,998 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/fly
+2025-08-03 07:45:43,003 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /fly (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb47d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:44,009 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /fly (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb6ad0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:46,018 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /fly (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10e0d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:46,019 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/fly after 3 attempts
+2025-08-03 07:45:47,024 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/vercel
+2025-08-03 07:45:47,029 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /vercel (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac7af90>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:48,038 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /vercel (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b11ac10>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:50,048 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /vercel (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac78e90>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:50,048 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/vercel after 3 attempts
+2025-08-03 07:45:51,051 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/netlify
+2025-08-03 07:45:51,055 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /netlify (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb4a50>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:52,064 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /netlify (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb4c50>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:54,072 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /netlify (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb44d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:54,072 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/netlify after 3 attempts
+2025-08-03 07:45:55,078 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/cloudflare
+2025-08-03 07:45:55,082 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /cloudflare (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b10dd50>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:56,092 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /cloudflare (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac22250>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:58,102 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /cloudflare (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10ac20d50>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:45:58,102 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/cloudflare after 3 attempts
+2025-08-03 07:45:59,103 - utils - INFO - Scraping Ashby: https://jobs.ashbyhq.com/fastly
+2025-08-03 07:45:59,108 - utils - WARNING - Request failed (attempt 1): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /fastly (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10b1184d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:46:00,117 - utils - WARNING - Request failed (attempt 2): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /fastly (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb44d0>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:46:02,127 - utils - WARNING - Request failed (attempt 3): HTTPSConnectionPool(host='jobs.ashbyhq.com', port=443): Max retries exceeded with url: /fastly (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10acb5a50>: Failed to resolve 'jobs.ashbyhq.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2025-08-03 07:46:02,128 - utils - ERROR - Failed to fetch https://jobs.ashbyhq.com/fastly after 3 attempts
+2025-08-03 07:46:03,133 - utils - INFO - Total jobs found: 0
+2025-08-03 07:46:03,133 - utils - INFO - Scraper test: Found 0 jobs
+2025-08-03 07:46:03,133 - utils - INFO - Skipping sheets writer test - not configured
+2025-08-03 07:46:03,133 - utils - INFO - Testing email digest...
+2025-08-03 07:46:03,134 - utils - INFO - All component tests completed successfully

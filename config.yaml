@@ -1,0 +1,128 @@
+# Infrastructure Hiring Scanner Configuration
+
+# Job role keywords to search for (case insensitive)
+job_keywords:
+  network_engineers:
+    - "network engineer"
+    - "network engineering"
+    - "network administrator"
+    - "network architect"
+    - "network operations"
+    - "networking"
+  
+  embedded_engineers:
+    - "embedded systems"
+    - "embedded engineer"
+    - "embedded software"
+    - "firmware engineer"
+    - "hardware engineer"
+    - "iot engineer"
+    - "embedded linux"
+  
+  data_center_engineers:
+    - "data center"
+    - "datacenter"
+    - "infrastructure engineer"
+    - "site reliability engineer"
+    - "sre"
+    - "devops engineer"
+    - "platform engineer"
+    - "infrastructure operations"
+
+# Target company domains to scrape
+target_domains:
+  greenhouse:
+    - "stripe"
+    - "databricks"
+    - "snowflake"
+    - "palantir"
+    - "robinhood"
+    - "coinbase"
+    - "plaid"
+    - "figma"
+    - "notion"
+    - "airtable"
+    - "linear"
+    - "vercel"
+    - "netlify"
+    - "cloudflare"
+    - "fastly"
+    - "datadog"
+    - "newrelic"
+    - "splunk"
+    - "elastic"
+    - "mongodb"
+  
+  lever:
+    - "netflix"
+    - "spotify"
+    - "slack"
+    - "zoom"
+    - "uber"
+    - "lyft"
+    - "airbnb"
+    - "doordash"
+    - "instacart"
+    - "pinterest"
+    - "snap"
+    - "twitter"
+    - "linkedin"
+    - "salesforce"
+    - "workday"
+    - "servicenow"
+    - "atlassian"
+    - "box"
+    - "dropbox"
+    - "twilio"
+  
+  ashby:
+    - "retool"
+    - "supabase"
+    - "planetscale"
+    - "railway"
+    - "render"
+    - "fly"
+    - "vercel"
+    - "netlify"
+    - "cloudflare"
+    - "fastly"
+
+# Google Sheets configuration
+sheets:
+  spreadsheet_name: "Infra Hiring Leads"
+  tabs:
+    - "network_engineers"
+    - "embedded_engineers"
+    - "data_center_engineers"
+
+# Email configuration
+email:
+  subject_prefix: "[Infra Hiring Scanner] Daily Summary"
+  sender_name: "Infra Hiring Scanner"
+
+# Scraping configuration
+scraping:
+  request_delay: 1  # seconds between requests
+  timeout: 30  # seconds
+  max_retries: 3
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+  
+  # HTML selectors for different job boards
+  selectors:
+    greenhouse:
+      job_container: 'div.opening, div.job, a.posting-btn, div[data-department], div[class*="opening"]'
+      title: 'a h3, a h4, a h5, h3, h4, h5'
+      location: 'span.location, div.location, span.department, div.department'
+      url: 'a[href]'
+    
+    lever:
+      job_container: 'div.posting, a.posting-btn, div.job, div[data-qa="posting"], div[class*="posting"]'
+      title: 'h5, h3, a, h4'
+      location: 'span.location, div.location, span.department, div.department'
+      url: 'a[href]'
+    
+    ashby:
+      job_container: 'div.job-posting, a.job-link, div.position, div[data-qa="job-posting"], div[class*="job"]'
+      title: 'h3, h4, a, h5'
+      location: 'span.location, div.location, span.department, div.department'
+      url: 'a[href]' 
